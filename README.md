@@ -1,3 +1,6 @@
+<!-- GitHub profile README for github.com/shahnad
+     How to use: copy this file into the README.md of the repo named "shahnad" (same as your username). -->
+
 <div align="center">
 
 <img src="https://shahnad.github.io/portfolio/profile.jpg" alt="Shahnad S" width="160" style="border-radius:50%" />
@@ -99,8 +102,6 @@ Team Lead and Senior Software Engineer with **8+ years** of experience building 
 <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
 <img src="https://img.shields.io/badge/Git_Flow-F05032?style=flat-square&logo=git&logoColor=white" />
 
-**Also worked with:** React Native · Vue.js · Nuxt.js · Angular · React Admin · React Table · PHP · CodeIgniter · Laravel · .NET · Postman · Swagger · Bruno · Azure Boards · Draw.io · dbdiagram · Kimi · Lovable
-
 **Architecture & Leadership:** System Design · Microservices · Micro-Frontends · Design Systems · Accessibility (WCAG) · Performance Optimization · Team Leadership · Technical Mentoring · Code Review · Agile/Scrum · Sprint Planning · Release Risk Management · Jira · Asana
 
 ---
@@ -181,16 +182,6 @@ Team Lead and Senior Software Engineer with **8+ years** of experience building 
 
 ---
 
-## 🏆 Engineering principles
-
-- ⚡ **Performance:** lazy loading, code splitting, memoization and faster page loads
-- 🔍 **SEO-friendly apps:** semantic HTML, metadata and crawlability
-- 🔐 **Security & privacy:** GDPR (Europe), CCPA/CPRA (California), COPPA (children's privacy) and Indian IT Rules
-- ♻️ **DRY code** and 🧱 **Atomic Design** with reusable component libraries and shared UI systems
-- 📚 **Engineering standards:** code reviews, documentation, ER/UML diagrams, PoCs and mentoring
-
----
-
 ## 💼 Experience
 
 | Role | Company | Period |
@@ -200,7 +191,7 @@ Team Lead and Senior Software Engineer with **8+ years** of experience building 
 | **Software Engineer** | Revyrieglobal Pvt Ltd · Thiruvananthapuram | Aug 2019 – Dec 2020 |
 | **PHP CodeIgniter Developer** | IGNOSI Enterprises · Thiruvananthapuram | Mar 2018 – Aug 2019 |
 
-🎓 **B.Tech in Computer Science** (2013 – 2017), College of Engineering, Attingal (IHRD), CUSAT · ✅ UAE Embassy & NORKA Roots attested
+🎓 **B.Tech in Computer Science** (2013 – 2017), College of Engineering, Attingal (IHRD), CUSAT
 
 🏅 **Certifications:** Claude Code in Action · Introduction to Claude Cowork · Claude 101 (Anthropic Claude Academy) · Generative AI Overview for Project Managers (PMI) · Next-Gen Web Development: JavaScript & AI Essentials
 
