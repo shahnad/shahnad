@@ -1,144 +1,232 @@
- # Hi there, I'm Shahnad S 👋
+<div align="center">
 
-**Team Lead & Senior Frontend Architect** | React, Next.js, TypeScript | Creator of [`react-edit-to-html`](https://www.npmjs.com/package/react-edit-to-html) | Focused on clean UI architecture & dev velocity.
+<img src="https://shahnad.github.io/portfolio/profile.jpg" alt="Shahnad S" width="160" style="border-radius:50%" />
+
+# Hi, I'm Shahnad S 👋
+
+<a href="https://shahnad.github.io/portfolio/">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&duration=2800&pause=900&color=00E0C6&center=true&vCenter=true&width=560&lines=Team+Lead;Senior+Frontend+Engineer;React+%26+TypeScript+Expert;Full+Stack+Developer;AI-Driven+Developer" alt="Typing roles" />
+</a>
+
+**Team Lead · Senior Frontend Engineer (React, TypeScript) · Full Stack (Node.js, Python)**
+<br/>
+📍 Kerala, India · ✈️ Open to relocate to **Dubai, UAE** · ⏱️ Available in 15 days
+
+<br/>
+
+<a href="https://shahnad.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/shahnad-s-a8594bb7"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://stackoverflow.com/users/9840345/shahnad-s"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+<a href="mailto:nshahnad90@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://shahnad.github.io/portfolio/resume.pdf"><img src="https://img.shields.io/badge/Resume-00E0C6?style=for-the-badge&logo=readdotcv&logoColor=black" alt="Resume" /></a>
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## 🧑‍💻 About me
 
-**Team Lead & Senior Software Engineer** with **8+ years** of experience spearheading frontend architecture, React ecosystems, and AI-accelerated workflows. Proven track record of mentoring high-performing engineering teams, managing complex enterprise products across **fintech** and **logistics**, and delivering scalable, high-performance web solutions.
+Team Lead and Senior Software Engineer with **8+ years** of experience building React and TypeScript platforms in **logistics, fintech and enterprise SaaS** for clients in 🇩🇪 Germany, 🇺🇸 the US, 🇬🇧 the UK, 🇵🇹 Portugal, 🇮🇳 India and 🇦🇪 Abu Dhabi.
 
-- **Role:** Team Lead | Frontend Engineer (React, TypeScript)
-- **Also:** Full Stack (Node.js, Python) | SQL | MongoDB | PostgreSQL
-- **Focus:** AI-Driven Development, Performance, Architecture
-- **Languages:** English (Professional), Arabic (Beginner), Malayalam (Native)
-- **Nationality:** Indian
-- **Visa:** Seeking UAE employment visa sponsorship
-- **Looking For:** Senior / Lead Frontend or Full Stack roles in Dubai, UAE
+- 👥 Lead a team of **5 developers**, owning architecture, coding standards and sprint delivery while still building features hands-on
+- 🤖 Use AI-driven development (**Claude, Cursor, GitHub Copilot**) with strict review gates to deliver **60% faster** without lowering quality
+- ⚡ Cut page load times by **40%** with lazy loading, code splitting and memoization
+- 🧱 Build fast, SEO-ready apps with **Atomic Design** and **DRY** principles
+- 🔐 Follow global privacy regulations: **GDPR, CCPA, COPPA, IT Rules**
+- 📦 Published the [`react-edit-to-html`](https://www.npmjs.com/package/react-edit-to-html) NPM package
+
+<div align="center">
+
+| 8+ | 6 | 60% | 40% |
+|:--:|:--:|:--:|:--:|
+| Years experience | Client countries | Faster delivery with AI | Faster page loads |
+
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Toolbox
 
-### 🎨 Frontend Architecture
-`React` · `Next.js` · `Vite` · `React Native` · `Vue.js` · `Nuxt.js` · `Angular` · `TypeScript` · `JavaScript` · `React Admin`
+**Frontend**
+<br/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" />
+<img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/React_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Material--UI-007FFF?style=flat-square&logo=mui&logoColor=white" />
+<img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" />
+<img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white" />
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
+<img src="https://img.shields.io/badge/AG--Grid-0C4A6E?style=flat-square&logo=aggrid&logoColor=white" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+<img src="https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black" />
 
-### 🧩 State Management & Styling
-`Redux` · `Zustand` · `Context API` · `React Query` · `React Table` · `AG-Grid` · `Tailwind CSS` · `SCSS` · `MUI` · `shadcn/ui` · `Bootstrap`
+**Backend & Data**
+<br/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" />
+<img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+<img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
+<img src="https://img.shields.io/badge/Temporal.io-000000?style=flat-square&logo=temporal&logoColor=white" />
 
-### ⚙️ Backend & APIs
-`Node.js` · `Express` · `NestJS` · `Python` · `FastAPI` · `PHP` · `CodeIgniter` · `Laravel` · `.NET` · `GraphQL` · `REST` · `Socket.io` · `Temporal.io`
+**AI-Driven Development**
+<br/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" />
+<img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Prompt_Engineering-7C5CFF?style=flat-square" />
 
-### 🗄️ Databases & Cloud / DevOps
-`MongoDB` · `MySQL` · `PostgreSQL` · `Firebase` · `AWS` · `Docker` · `CI/CD` · `Git` · `Webpack`
+**Quality & DevOps**
+<br/>
+<img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" />
+<img src="https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
+<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/Git_Flow-F05032?style=flat-square&logo=git&logoColor=white" />
 
-### 🤖 AI Tools
-`Claude` · `Cursor` · `Copilot` · `Codex` · `Kimi` · `Lovable`
+**Also worked with:** React Native · Vue.js · Nuxt.js · Angular · React Admin · React Table · PHP · CodeIgniter · Laravel · .NET · Postman · Swagger · Bruno · Azure Boards · Draw.io · dbdiagram · Kimi · Lovable
 
-### 🧪 Testing, Project Management & Practices
-`Playwright` · `Jest` · `Testing Library` · `Postman` · `Swagger` · `Bruno` · `Jira` · `Asana` · `Azure Boards` · `Draw.io` · `dbdiagram`
+**Architecture & Leadership:** System Design · Microservices · Micro-Frontends · Design Systems · Accessibility (WCAG) · Performance Optimization · Team Leadership · Technical Mentoring · Code Review · Agile/Scrum · Sprint Planning · Release Risk Management · Jira · Asana
 
-**Practices:** Agile/Scrum · Code Review · Performance Optimization · Team Leadership · Mentoring
+---
+
+## 🚀 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://shahnad.github.io/portfolio/projects/fredi.jpg" alt="Fredi Ecosystem" />
+      <h3>🚚 Fredi Ecosystem</h3>
+      <sub>🇩🇪 Germany · BEO Software</sub>
+      <p>Multi-carrier shipping management platform and centralized configuration panel for carrier authorization and end-to-end shipment handling.</p>
+      <code>React</code> <code>TypeScript</code> <code>Redux</code> <code>Zustand</code> <code>React Query</code> <code>shadcn/ui</code> <code>.NET</code>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://shahnad.github.io/portfolio/projects/rtsm.jpg" alt="RTSM" />
+      <h3>🧪 RTSM</h3>
+      <sub>🇮🇳 India · Ateam Info Soft</sub>
+      <p>Randomization and Trial Supply Management platform for clinical-trial patient allocation and investigational product supply.</p>
+      <code>React</code> <code>Zustand</code> <code>Tailwind</code> <code>Express</code> <code>PostgreSQL</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://shahnad.github.io/portfolio/projects/greythr-pro.jpg" alt="greytHR PRO" />
+      <h3>💼 greytHR PRO</h3>
+      <sub>🇮🇳 India · Ateam Info Soft</sub>
+      <p>Multi-client hub for payroll service providers to administer many greytHR accounts with single sign-on and unified dashboards.</p>
+      <code>React</code> <code>Redux</code> <code>AG-Grid</code> <code>GraphQL</code> <code>MongoDB</code> <code>Temporal.io</code>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://shahnad.github.io/portfolio/projects/field-master.jpg" alt="Field Master Console" />
+      <h3>🗺️ Field Master Console</h3>
+      <sub>🇦🇪 Abu Dhabi · Freelance</sub>
+      <p>Automation platform for fieldwork contracts with interactive mapping, real-time agent tracking and communication.</p>
+      <code>React</code> <code>Redux</code> <code>Leaflet</code> <code>Google Maps</code> <code>Socket.io</code> <code>Python</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://shahnad.github.io/portfolio/projects/tab-surfaces-customer.jpg" alt="TAB Surfaces" />
+      <h3>🪨 TAB Surfaces</h3>
+      <sub>🇮🇳 India · Ateam Info Soft</sub>
+      <p>E-commerce and admin platform for a global natural stone and quartz processor: stock, promotions, customer accounts and checkout.</p>
+      <code>React</code> <code>Redux</code> <code>Stripe</code> <code>Firebase</code> <code>Laravel</code>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://shahnad.github.io/portfolio/projects/mcgl.jpg" alt="MCGL Digital Library" />
+      <h3>🛢️ MCGL Digital Library</h3>
+      <sub>🇺🇸 United States · Ateam Info Soft</sub>
+      <p>Map-based portal to explore and securely buy Oklahoma Corporation Commission petroleum well records.</p>
+      <code>React</code> <code>Redux</code> <code>Mapbox</code> <code>Stripe</code> <code>Node.js</code>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>➕ More projects</b></summary>
+<br/>
+
+| Project | Where | What | Stack |
+|---|---|---|---|
+| 🕌 **Build A Masjid** | 🇦🇪 Abu Dhabi · Ateam | Global charity platform with multi-gateway donations and milestone analytics | React, GraphQL, Tailwind, Redux, Stripe, PayPal |
+| 🏭 **MES** | 🇵🇹 Portugal · Ateam | Manufacturing workflows with barcode scanning, packing, live messaging and payments | React, TypeScript, Node.js, Redux, MUI, Socket.io, Stripe |
+| 🗄️ **SQL Mecha** | 🇮🇳 India · Ateam | Secure SQL runner tied to Jira tickets and permission levels | React, Redux, AG-Grid, MUI, Socket.io, Node.js |
+| 📦 **[react-edit-to-html](https://www.npmjs.com/package/react-edit-to-html)** | NPM · BEO Software | HTML editor and template builder for invoices, shipping lists and emails | TypeScript, HTML, CSS |
+| 🛃 **Reybex** | 🇩🇪 Germany · BEO Software | Messaging interface between internal tools and customs clearance apps | React, Redux, JavaScript |
+| 🏦 **NBFC & Chit Fund Software** | 🇮🇳 India · IGNOSI | Core banking for NBFC and Nidhi institutions: deposits, loans, renewals | PHP, CodeIgniter, jQuery |
+| 📅 **Leave Management System** | 🇮🇳 India · Revyrieglobal | Leave tracking, goal alignment and peer communication portal | React, Next.js, MUI, TypeScript |
+| 🎵 **Surreal Music** | 🇬🇧 UK · Revyrieglobal | Music streaming and e-commerce with membership tiers | Angular, TypeScript, Stripe |
+| 🩺 **Local Physio** | 🇺🇸 US · Ateam | Healthcare locator with hospital mapping and consultation booking | Vue, Nuxt.js, Node.js |
+| 🥗 **FYBR** | 🇺🇸 US · Revyrieglobal | Admin dashboard for custom nutrition plans and diet charts | React Admin, TypeScript |
+
+👉 See them all with screenshots at **[shahnad.github.io/portfolio](https://shahnad.github.io/portfolio/#projects)**
+
+</details>
+
+---
+
+## 🏆 Engineering principles
+
+- ⚡ **Performance:** lazy loading, code splitting, memoization and faster page loads
+- 🔍 **SEO-friendly apps:** semantic HTML, metadata and crawlability
+- 🔐 **Security & privacy:** GDPR (Europe), CCPA/CPRA (California), COPPA (children's privacy) and Indian IT Rules
+- ♻️ **DRY code** and 🧱 **Atomic Design** with reusable component libraries and shared UI systems
+- 📚 **Engineering standards:** code reviews, documentation, ER/UML diagrams, PoCs and mentoring
 
 ---
 
 ## 💼 Experience
 
-### 🚀 Team Lead — BEO Software Private Limited
-*Sep 2025 – Present*
-- Lead a team of **5 developers** delivering logistics & shipping platforms for **German clients**, owning architecture decisions, coding standards and sprint delivery.
-- Break down requirements, assign tasks, track timelines and manage risks to keep releases on schedule.
-- Review code, enforce quality standards across projects, and mentor junior developers.
-- Act as the link between the development team, management and clients.
-- Stay hands-on, building features in **React, TypeScript, Redux and Zustand** (Fredi Ecosystem, Reybex).
-- Use AI-assisted workflows (**Claude, Cursor, Copilot**) in development and code review, achieving **60% faster delivery**.
+| Role | Company | Period |
+|---|---|---|
+| **Team Lead** | BEO Software Pvt Ltd · Ernakulam | Sep 2025 – Present |
+| **Senior Software Engineer** | Ateam Info Soft Solutions · Thiruvananthapuram | Dec 2020 – Sep 2025 |
+| **Software Engineer** | Revyrieglobal Pvt Ltd · Thiruvananthapuram | Aug 2019 – Dec 2020 |
+| **PHP CodeIgniter Developer** | IGNOSI Enterprises · Thiruvananthapuram | Mar 2018 – Aug 2019 |
 
-### 💻 Software Engineer — Ateam Info Soft Solutions Private Limited
-*Dec 2020 – Sep 2025*
-- Built and maintained **React & TypeScript** web applications for clients in the **US, Portugal, India and Abu Dhabi**, across manufacturing, e-commerce, energy, clinical trials and fintech.
-- Improved performance using lazy loading, code splitting and memoization, **reducing page load time by 40%**.
-- Integrated **REST and GraphQL** APIs, **Stripe and PayPal** payments, and real-time features using **Socket.io**.
-- Set up build tooling with **Webpack, Vite and Babel**, and built reusable, maintainable component libraries.
-- Wrote technical documentation, design documents and workflow documents so developers and clients could understand, maintain and extend each system.
-- Designed database schemas and created **ER and UML diagrams** to plan data models and system structure before development began.
-- Estimated tasks and took part in sprint planning to set realistic timelines and keep releases on schedule.
-- Built **proofs of concept (POCs)** for complex features to confirm feasibility and reduce technical risk before full development.
+🎓 **B.Tech in Computer Science** (2013 – 2017), College of Engineering, Attingal (IHRD), CUSAT · ✅ UAE Embassy & NORKA Roots attested
 
-### 🌐 Software Engineer — Revyrieglobal Private Limited
-*Aug 2019 – Dec 2020*
-- Developed web applications in **React, React Admin, Angular and Next.js** for clients in the **UK, US and India** (Surreal Music, FYBR, Leave Management System).
-- Built scalable architecture with reusable components and managed npm packages and dependencies.
-- Integrated REST APIs and delivered projects on schedule.
+🏅 **Certifications:** Claude Code in Action · Introduction to Claude Cowork · Claude 101 (Anthropic Claude Academy) · Generative AI Overview for Project Managers (PMI) · Next-Gen Web Development: JavaScript & AI Essentials
 
-### 🏦 PHP CodeIgniter Developer — IGNOSI Enterprises, Technopark
-*Mar 2018 – Aug 2019*
-- Built secure web applications for financial institutions in India: **chit fund, Nidhi and NBFC lending software**.
-- Automated core banking functions including fixed and recurring deposits, gold, personal, vehicle and home loans, and alert and renewal systems.
-- Developed PHP (CodeIgniter) websites for multiple banks and financial institutions — responsive sites with contact pages and forms.
-- Applied financial domain knowledge to meet functional and regulatory compliance requirements.
+🗣️ **Languages:** English · Malayalam · Hindi · Tamil · Arabic
 
 ---
 
-## 📊 Impact at a Glance
+## 📊 GitHub stats
 
-| ⚡ **60%** | 📉 **40%** | 👥 **5** | 🌍 **6+** |
-| :---: | :---: | :---: | :---: |
-| faster delivery with AI-assisted workflows | reduction in page load time | developers led | countries served (🇩🇪 🇺🇸 🇵🇹 🇮🇳 🇦🇪 🇬🇧) |
+<div align="center">
 
----
+<img src="https://github-readme-stats.vercel.app/api?username=shahnad&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahnad&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
 
-## 🚀 Featured Projects
-
-| Project | What I Built | Tech Stack |
-| :--- | :--- | :--- |
-| **Fredi Ecosystem** *(Fredi Admin & Fredi Web)* 🇩🇪 BEO Software | Multi-carrier shipping management platform with a centralized configuration panel; streamlined logistics setup, carrier authorization and end-to-end shipment handling across multiple destinations. | React, Vite, Redux, Zustand, TypeScript, React Query, shadcn/ui, .NET |
-| **RTSM** 🇮🇳 Ateam Info Soft | Randomization and Trial Supply Management platform used in clinical trials to manage patient allocation and control the supply chain for investigational products. | React JS, Zustand, React-table, Tailwind, ExpressJS, RestAPI, PostgreSQL |
-| **greytHR PRO** 🇮🇳 Ateam Info Soft | Multi-client platform letting payroll providers administer multiple greytHR accounts from one hub, with SSO and unified dashboards. | React, Redux, AG-Grid, Tailwind, Socket.io, Express, GraphQL, MongoDB, Temporal.io |
-| **MES – Manufacturing Execution System** 🇵🇹 Ateam Info Soft | End-to-end manufacturing workflow app with real-time barcode scanning, inventory packing, live messaging and secure payments. | React, TypeScript, Node.js, Redux, MUI, SCSS, Socket.io, Stripe |
-| **TAB Surfaces** *(Admin & Customer Platform)* 🇮🇳 Ateam Info Soft | E-commerce and administrative platform for a global natural stone & quartz processor — inventory management for stocks, special promotions, customer accounts and secure checkout. | React, Redux, Stripe, Bootstrap, SCSS, Firebase, Laravel |
-| **Field Master Console** 🇦🇪 Freelance | Automation platform for end-to-end management of complex fieldwork contracts with interactive mapping, real-time tracking and communication capabilities for field agents. | React, Redux, Leaflet, Google Maps, Socket.io, SCSS, Python |
-| **MCGL Digital Library** 🇺🇸 Ateam Info Soft | Document & data portal for petroleum well records (Oklahoma Corporation Commission) with map-based exploration and secure document purchase. | React, Redux, Mapbox, Stripe, MUI, SCSS, Node |
-| **SQL Mecha** 🇮🇳 Ateam Info Soft | Secure internal developer tool for executing SQL queries tied to assigned Jira tickets by permission level, with high-performance data grids and real-time execution feedback. | React, Redux, AG-Grid, MUI, Socket.io, JavaScript, SCSS, Node |
-| **Build A Masjid** 🇦🇪 Ateam Info Soft | Global charity platform for international donations and transparent project tracking, with multi-gateway payments and real-time milestone analytics. | React, GraphQL, Tailwind CSS, Redux, Stripe, PayPal, JavaScript |
-| **Reybex** 🇩🇪 BEO Software | Messaging interface connecting internal tools with external customs clearance applications to streamline shipment processing workflows. | React, Redux, JavaScript, CSS |
-| **NBFC / Chit Fund Lending Software** 🇮🇳 IGNOSI Enterprises | Core banking & financial management software for NBFC and Nidhi institutions — deposits, multi-type loans (gold, personal, vehicle, home), automated alerts and renewals. | PHP, CodeIgniter, jQuery, Ajax, SCSS |
-| **react-edit-to-html** *(NPM Package)* 🇩🇪 BEO Software | Customizable, responsive HTML editor and visual template builder for generating dynamic backend invoices, shipping lists and email templates. [📦 View on npm](https://www.npmjs.com/package/react-edit-to-html) | TypeScript, HTML, CSS |
-| **Leave Management System (LMS)** 🇮🇳 Revyrieglobal | Employee portal for leave applications and tracking, team goal alignment and peer-to-peer communication. | React, Next.js, MUI, TypeScript, Node.js |
-| **Surreal Music** 🇬🇧 Revyrieglobal | Music streaming and e-commerce app with membership tiers, artist following and merchandise purchases. | Angular, Angular Material, TypeScript, Stripe, SCSS |
-| **Local Physio** 🇺🇸 Ateam Info Soft | Healthcare locator app with nearest-hospital mapping, directory search and online medical consultation booking. | Vue, Nuxt.js, Node.js, TypeScript, SCSS |
-| **FYBR** 🇺🇸 Revyrieglobal | Admin dashboard to manage, create and integrate custom nutritional plans and diet charts. | React Admin, React, TypeScript, SCSS |
+</div>
 
 ---
 
-## 🏆 Achievements & Engineering Principles
+<div align="center">
 
-- ⚡ **Application Performance Optimization** — lazy loading, code splitting, memoization and improved page-load performance.
-- 🔍 **SEO-Friendly Applications** — semantic HTML, metadata and search-engine crawlability.
-- 🔐 **Security & Privacy** — privacy requirements aligned with **GDPR** (Europe), **CCPA/CPRA** (California, USA), **COPPA** (children's online privacy) and **Indian IT Rules** (India).
-- ♻️ **DRY Principles** — reducing duplicated code and improving maintainability.
-- 🧱 **Reusable Components & Atomic Design** — scalable component architecture and shared UI systems.
-- 📚 **Engineering Standards** — code reviews, documentation and mentoring.
+### 🤝 Let's build something amazing
 
----
+Open to Team Lead and Senior Frontend roles, especially in **Dubai, UAE**.
+<br/>
+📧 **[nshahnad90@gmail.com](mailto:nshahnad90@gmail.com)** · 🌐 **[shahnad.github.io/portfolio](https://shahnad.github.io/portfolio/)**
 
-## 🎓 Education
+<img src="https://komarev.com/ghpvc/?username=shahnad&color=7c5cff&style=flat-square&label=Profile+views" alt="Profile views" />
 
-**B.Tech in Computer Science** (2013 – 2017)  
-College of Engineering, Attingal (IHRD) — Cochin University of Science and Technology (CUSAT)  
-✅ **UAE Embassy & NORKA Roots Attested**
-
----
-
-## 📜 Certifications
-
-- 🎯 Generative AI Overview for Project Managers — **Project Management Institute**
-- 🤖 Claude Academy: Claude Code in Action — **Anthropic**
-- 🤝 Claude Academy: Introduction to Claude Cowork — **Anthropic**
-- 🧠 Claude Academy: Claude 101 — **Anthropic**
-- 🌐 Next-Gen Web Development: JavaScript & AI Essentials
-
----
-
-## 📫 Let's Connect
-
-I'm open to **Senior / Lead Frontend & Full Stack roles in Dubai, UAE** and happy to chat about React architecture, team leadership, or AI-accelerated engineering.
+</div>
