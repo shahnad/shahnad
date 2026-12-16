@@ -1,10 +1,9 @@
 <!-- GitHub profile README for github.com/shahnad
      How to use: copy this file into the README.md of the repo named "shahnad" (same as your username). -->
 
-<div align="center">
+<div align="left">
 
-<img src="https://shahnad.github.io/portfolio/profile.jpg" alt="Shahnad S" width="160" style="border-radius:50%" />
-
+ 
 # Hi, I'm Shahnad S 👋
 
 <a href="https://shahnad.github.io/portfolio/">
